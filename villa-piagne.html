@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Villa Piagne Bastos — Refuge boutique à Yaoundé | Chambres, Restaurant & Événements</title>
+<meta name="description" content="Villa Piagne Bastos : boutique-hôtel, restaurant afro-métissé et espace événementiel au cœur de Yaoundé. La paix. La quiétude. Le style. Ouvert 24h/7." />
+<meta property="og:title" content="Villa Piagne Bastos — Votre refuge secret à Yaoundé" />
+<meta property="og:description" content="Chambres cosy, cuisine afro-métissée et événements privés dans le quartier Bastos. Ouvert 24h/7." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://villapiagne.example/og-image.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "Villa Piagne Bastos",
+  "description": "Boutique-hôtel, restaurant afro-métissé et espace événementiel à Bastos, Yaoundé.",
+  "image": "https://villapiagne.example/og-image.jpg",
+  "telephone": "+237692204245",
+  "email": "villapiagne@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Quartier Bastos",
+    "addressLocality": "Yaoundé",
+    "addressCountry": "CM"
+  },
+  "openingHours": "Mo-Su 00:00-23:59",
+  "priceRange": "$$$",
+  "sameAs": [
+    "https://www.instagram.com/villapiagne",
+    "https://www.facebook.com/Villa-Piagne-Bastos"
+  ]
+}
+</script>
+<style>
+  :root{
+    --green:#1a3c2e;
+    --green-deep:#0f2a1f;
+    --gold:#c9a84c;
+    --ivory:#faf8f2;
+    --charcoal:#2b2b2b;
+    --terracotta:#c4622d;
+    --terracotta-hover:#a8521f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',sans-serif;
+    color:var(--charcoal);
+    background:var(--ivory);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4{font-family:'Playfair Display',serif;font-weight:600;color:var(--green-deep);line-height:1.2}
+  h1{font-size:clamp(2.2rem,5vw,4rem)}
+  h2{font-size:clamp(1.8rem,3.5vw,2.8rem);margin-bottom:1rem}
+  h3{font-size:1.4rem;margin-bottom:.5rem}
+  a{text-decoration:none;color:inherit}
+  img{max-width:100%;display:block}
+  .container{max-width:1200px;margin:0 auto;padding:0 1.5rem}
+  section{padding:5rem 0;position:relative}
+  .section-title{text-align:center;margin-bottom:.5rem}
+  .section-sub{text-align:center;color:#666;margin-bottom:3rem;font-size:1.05rem}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 1.6rem;border-radius:50px;font-weight:600;font-size:.95rem;cursor:pointer;transition:all .3s ease;border:2px solid transparent;font-family:'Inter',sans-serif}
+  .btn-terracotta{background:var(--terracotta);color:#fff}
+  .btn-terracotta:hover{background:var(--terracotta-hover);transform:translateY(-2px);box-shadow:0 10px 25px rgba(196,98,45,.35)}
+  .btn-gold-outline{border-color:var(--gold);color:var(--gold);background:transparent}
+  .btn-gold-outline:hover{background:var(--gold);color:var(--green-deep)}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-green:hover{background:var(--green-deep)}
+  .btn-whatsapp{background:#25D366;color:#fff}
+  .btn-whatsapp:hover{background:#1ebe57}
+
+  /* NAV */
+  nav.navbar{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    padding:1.1rem 0;
+    transition:all .35s ease;
+    background:transparent;
+  }
+  nav.navbar.scrolled{background:var(--green-deep);box-shadow:0 4px 20px rgba(0,0,0,.25);padding:.7rem 0}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;max-width:1280px;margin:0 auto;padding:0 1.5rem}
+  .logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-family:'Playfair Display',serif;font-weight:700;font-size:1.4rem;letter-spacing:2px}
+  .logo i{color:var(--gold)}
+  .nav-links{display:flex;gap:2rem;align-items:center;list-style:none}
+  .nav-links a{color:#fff;font-size:.92rem;font-weight:500;position:relative;transition:color .2s}
+  .nav-links a::after{content:'';position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--gold);transition:width .3s}
+  .nav-links a:hover{color:var(--gold)}
+  .nav-links a:hover::after{width:100%}
+  .nav-cta{background:var(--terracotta);color:#fff;padding:.6rem 1.2rem;border-radius:50px;font-weight:600;font-size:.85rem}
+  .nav-cta:hover{background:var(--terracotta-hover)}
+  .hamburger{display:none;color:#fff;font-size:1.5rem;background:none;border:none;cursor:pointer}
+
+  /* HERO */
+  .hero{
+    min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;position:relative;overflow:hidden;
+    background:
+      linear-gradient(135deg,rgba(15,42,31,.85),rgba(0,0,0,.75)),
+      radial-gradient(circle at 20% 30%,#1a3c2e 0%,#0a1a13 60%,#000 100%);
+  }
+  .hero::before{
+    content:'';position:absolute;inset:0;
+    background-image:
+      radial-gradient(circle at 80% 20%,rgba(201,168,76,.15) 0%,transparent 40%),
+      radial-gradient(circle at 10% 80%,rgba(196,98,45,.12) 0%,transparent 40%);
+    pointer-events:none;
+  }
+  .hero-content{position:relative;z-index:2;padding:0 1.5rem;max-width:900px}
+  .hero h1{color:#fff;margin-bottom:1.2rem}
+  .hero h1 span{color:var(--gold);font-style:italic}
+  .hero p.sub{font-size:1.15rem;margin-bottom:2rem;color:#e8e3d3;font-weight:300}
+  .hero-buttons{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:3rem}
+  .trust-row{display:flex;flex-wrap:wrap;justify-content:center;gap:1.5rem 2rem;font-size:.9rem;color:#e8e3d3}
+  .trust-row span{display:inline-flex;align-items:center;gap:.4rem}
+  .scroll-down{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);color:var(--gold);font-size:1.6rem;animation:bounce 2s infinite;z-index:3}
+  @keyframes bounce{0%,20%,50%,80%,100%{transform:translateX(-50%) translateY(0)}40%{transform:translateX(-50%) translateY(-10px)}60%{transform:translateX(-50%) translateY(-5px)}}
+
+  /* ABOUT */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+  .about-image{
+    height:480px;border-radius:12px;position:relative;overflow:hidden;
+    background:linear-gradient(135deg,#1a3c2e 0%,#2d5a3d 50%,#c9a84c 100%);
+    box-shadow:0 20px 60px rgba(26,60,46,.25);
+  }
+  .about-image::after{
+    content:'\f1bd';font-family:'Font Awesome 6 Free';font-weight:900;
+    position:absolute;bottom:30px;right:30px;font-size:6rem;color:rgba(255,255,255,.15);
+  }
+  .about-image::before{
+    content:'';position:absolute;inset:0;
+    background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.03) 0,rgba(255,255,255,.03) 1px,transparent 1px,transparent 12px);
+  }
+  .about-text p{margin-bottom:1.5rem;color:#555;font-size:1.02rem}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;padding-top:2rem;border-top:1px solid #e0d9c5}
+  .stat{text-align:center}
+  .stat-num{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;color:var(--gold);display:block;line-height:1}
+  .stat-label{font-size:.8rem;color:#666;text-transform:uppercase;letter-spacing:1px;margin-top:.3rem}
+  .floating-quote{margin-top:2rem;padding-left:1rem;border-left:3px solid var(--gold);font-family:'Playfair Display',serif;font-style:italic;color:var(--green);font-size:1.1rem}
+
+  /* ROOMS */
+  #rooms{background:#fff}
+  .rooms-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+  .room-card{background:var(--ivory);border-radius:14px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.06);transition:all .35s ease;display:flex;flex-direction:column}
+  .room-card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(26,60,46,.15)}
+  .room-image{
+    height:220px;position:relative;
+    background:linear-gradient(135deg,#1a3c2e 0%,#3a6b4f 50%,#c9a84c 100%);
+  }
+  .room-image::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(60deg,rgba(255,255,255,.04) 0,rgba(255,255,255,.04) 2px,transparent 2px,transparent 14px)}
+  .room-image i.bg-icon{position:absolute;bottom:15px;right:15px;font-size:3.5rem;color:rgba(255,255,255,.2)}
+  .badge{position:absolute;top:15px;left:15px;background:var(--terracotta);color:#fff;padding:.35rem .8rem;border-radius:20px;font-size:.75rem;font-weight:600;z-index:2}
+  .badge.gold{background:var(--gold);color:var(--green-deep)}
+  .room-body{padding:1.5rem;display:flex;flex-direction:column;flex:1}
+  .room-body h3{color:var(--green-deep);font-size:1.35rem}
+  .room-body p{color:#666;font-size:.92rem;margin:.6rem 0 1rem}
+  .amenities{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;font-size:.78rem;color:#555}
+  .amenities span{background:rgba(26,60,46,.07);padding:.3rem .65rem;border-radius:6px}
+  .room-card .btn{margin-top:auto;align-self:flex-start;padding:.6rem 1.2rem;font-size:.85rem}
+  .help-banner{margin-top:3rem;background:var(--green);color:#fff;border-radius:14px;padding:2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem}
+  .help-banner h3{color:#fff;margin:0}
+  .help-banner p{color:#cfe0d6;font-size:.95rem;margin-top:.3rem}
+
+  /* RESTAURANT */
+  #restaurant{background:var(--ivory)}
+  .tabs{display:flex;justify-content:center;gap:.5rem;margin-bottom:2.5rem;flex-wrap:wrap}
+  .tab-btn{padding:.8rem 1.6rem;border:2px solid var(--green);background:transparent;color:var(--green);border-radius:50px;cursor:pointer;font-weight:600;font-family:'Inter',sans-serif;transition:all .25s}
+  .tab-btn.active,.tab-btn:hover{background:var(--green);color:#fff}
+  .tab-panel{display:none;animation:fadeIn .4s ease}
+  .tab-panel.active{display:block}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+  .tab-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+  .tab-image{height:380px;border-radius:12px;background:linear-gradient(135deg,#1a3c2e 0%,#c9a84c 100%);position:relative;overflow:hidden}
+  .tab-image i{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:rgba(255,255,255,.25);font-size:6rem}
+  .highlights{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.5rem}
+  .highlight{background:#fff;padding:1rem;border-radius:10px;border-left:3px solid var(--gold);font-size:.92rem}
+  .highlight strong{display:block;color:var(--green);margin-bottom:.2rem}
+  .library-note{margin-top:1.5rem;padding:1rem 1.2rem;background:rgba(26,60,46,.06);border-radius:10px;font-style:italic;color:var(--green);border-left:3px solid var(--terracotta)}
+
+  /* EVENTS */
+  #events{background:#fff}
+  .events-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-bottom:3rem}
+  .event-card{background:var(--ivory);padding:2rem 1.5rem;border-radius:14px;text-align:center;transition:all .3s;border-top:4px solid var(--gold)}
+  .event-card:hover{transform:translateY(-6px);box-shadow:0 15px 35px rgba(0,0,0,.08)}
+  .event-icon{font-size:2.5rem;margin-bottom:1rem}
+  .event-card h3{font-size:1.15rem;color:var(--green-deep)}
+  .event-card p{font-size:.88rem;color:#666;margin:.7rem 0 1.2rem}
+  .event-card .btn{padding:.55rem 1.1rem;font-size:.82rem}
+  .dimanche-box{background:linear-gradient(135deg,var(--green) 0%,var(--green-deep) 100%);color:#fff;padding:2rem;border-radius:14px;text-align:center;margin-bottom:3rem;border:2px solid var(--gold)}
+  .dimanche-box h3{color:var(--gold);font-size:1.6rem;margin-bottom:.5rem}
+  .dimanche-box p{color:#e8e3d3;margin-bottom:1rem}
+  .dimanche-box a{color:var(--gold);font-weight:600;border-bottom:1px solid var(--gold);padding-bottom:2px}
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:160px;gap:.8rem}
+  .gallery div{border-radius:10px;background:linear-gradient(135deg,#1a3c2e,#c9a84c);position:relative;overflow:hidden}
+  .gallery div::after{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.05) 0,rgba(255,255,255,.05) 2px,transparent 2px,transparent 12px)}
+  .gallery div:nth-child(1){grid-row:span 2}
+  .gallery div:nth-child(4){grid-row:span 2}
+  .gallery div:nth-child(2){background:linear-gradient(135deg,#2d5a3d,#c4622d)}
+  .gallery div:nth-child(3){background:linear-gradient(135deg,#c9a84c,#1a3c2e)}
+  .gallery div:nth-child(5){background:linear-gradient(135deg,#0f2a1f,#c9a84c)}
+  .gallery div:nth-child(6){background:linear-gradient(135deg,#c4622d,#1a3c2e)}
+
+  /* TESTIMONIALS */
+  #testimonials{background:var(--ivory)}
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+  .testi-card{background:#fff;padding:2rem;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.05);position:relative}
+  .testi-card::before{content:'\201C';position:absolute;top:-10px;left:20px;font-family:'Playfair Display',serif;font-size:5rem;color:var(--gold);opacity:.4;line-height:1}
+  .stars{color:var(--gold);margin-bottom:.8rem;font-size:.95rem}
+  .testi-card p{font-style:italic;color:#444;margin-bottom:1rem}
+  .testi-author{font-weight:600;color:var(--green);font-size:.92rem}
+
+  /* BOOKING CTA */
+  #booking{background:linear-gradient(135deg,var(--green-deep) 0%,var(--green) 100%);color:#fff;text-align:center;position:relative;overflow:hidden}
+  #booking::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle at 20% 50%,rgba(201,168,76,.15),transparent 50%),radial-gradient(circle at 80% 50%,rgba(196,98,45,.12),transparent 50%)}
+  #booking .container{position:relative;z-index:2}
+  #booking h2{color:#fff}
+  #booking h2 span{color:var(--gold);font-style:italic}
+  #booking p.sub{color:#e8e3d3}
+  .booking-ctas{display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap;margin-top:2rem}
+  .booking-ctas .btn{padding:1.1rem 2rem;font-size:1rem}
+
+  /* CONTACT */
+  #contact{background:#fff}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:3rem;margin-bottom:3rem}
+  .contact-info{background:var(--green);color:#fff;padding:2.5rem;border-radius:14px}
+  .contact-info h3{color:var(--gold);margin-bottom:1.5rem}
+  .contact-info ul{list-style:none}
+  .contact-info li{display:flex;align-items:center;gap:.8rem;padding:.8rem 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:.95rem}
+  .contact-info li i{color:var(--gold);width:20px}
+  .contact-info a{color:#fff}
+  .social{margin-top:1.5rem;display:flex;gap:.8rem}
+  .social a{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;transition:all .25s;color:#fff}
+  .social a:hover{background:var(--gold);color:var(--green-deep)}
+  .contact-form{background:var(--ivory);padding:2.5rem;border-radius:14px}
+  .form-group{margin-bottom:1.2rem}
+  .form-group label{display:block;margin-bottom:.4rem;font-weight:500;font-size:.9rem;color:var(--green-deep)}
+  .form-group input,.form-group select,.form-group textarea{
+    width:100%;padding:.85rem 1rem;border:1px solid #d8d0bd;border-radius:8px;font-family:'Inter',sans-serif;font-size:.95rem;background:#fff;transition:border-color .2s
+  }
+  .form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--gold)}
+  .form-group textarea{resize:vertical;min-height:110px}
+  .map{border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.1)}
+  .map iframe{width:100%;height:420px;border:0;display:block}
+
+  /* FOOTER */
+  footer{background:var(--green-deep);color:#cfe0d6;padding:4rem 0 1.5rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2.5rem;margin-bottom:2.5rem}
+  .footer-brand .logo{color:#fff;margin-bottom:1rem}
+  .footer-brand p{font-style:italic;color:var(--gold);font-family:'Playfair Display',serif}
+  footer h4{font-family:'Inter',sans-serif;color:#fff;margin-bottom:1rem;font-size:1rem;text-transform:uppercase;letter-spacing:1.5px}
+  footer ul{list-style:none}
+  footer ul li{margin-bottom:.6rem}
+  footer ul a{color:#cfe0d6;font-size:.92rem;transition:color .2s}
+  footer ul a:hover{color:var(--gold)}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:1.5rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.85rem;color:#8aa899}
+  .footer-bottom a{color:var(--gold)}
+
+  /* FLOATING */
+  .wa-float{position:fixed;bottom:24px;right:24px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.8rem;box-shadow:0 6px 20px rgba(37,211,102,.5);z-index:90;transition:transform .25s;animation:pulse 2s infinite}
+  .wa-float:hover{transform:scale(1.08)}
+  @keyframes pulse{0%{box-shadow:0 6px 20px rgba(37,211,102,.5),0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 6px 20px rgba(37,211,102,.5),0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 6px 20px rgba(37,211,102,.5),0 0 0 0 rgba(37,211,102,0)}}
+  .back-top{position:fixed;bottom:24px;left:24px;width:48px;height:48px;background:var(--green);color:#fff;border:none;border-radius:50%;cursor:pointer;display:none;align-items:center;justify-content:center;font-size:1.1rem;box-shadow:0 4px 15px rgba(0,0,0,.2);z-index:90;transition:all .25s}
+  .back-top:hover{background:var(--terracotta)}
+  .back-top.visible{display:flex}
+
+  /* SCROLL ANIMATIONS */
+  .reveal{opacity:0;transform:translateY(30px);transition:all .8s ease}
+  .reveal.visible{opacity:1;transform:translateY(0)}
+
+  /* RESPONSIVE */
+  @media (max-width:900px){
+    .hamburger{display:block}
+    .nav-links{position:fixed;top:0;right:-100%;height:100vh;width:75%;max-width:320px;background:var(--green-deep);flex-direction:column;justify-content:center;gap:1.8rem;transition:right .35s ease;padding:2rem}
+    .nav-links.open{right:0}
+    .nav-cta{margin-top:1rem}
+    .about-grid,.tab-grid,.contact-grid{grid-template-columns:1fr;gap:2rem}
+    .about-image{height:320px}
+    .rooms-grid,.testi-grid{grid-template-columns:repeat(2,1fr)}
+    .events-grid{grid-template-columns:repeat(2,1fr)}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr;gap:2rem}
+    .stats{grid-template-columns:repeat(2,1fr);gap:1.5rem}
+    section{padding:3.5rem 0}
+  }
+  @media (max-width:560px){
+    .rooms-grid,.testi-grid,.events-grid,.footer-grid{grid-template-columns:1fr}
+    .hero-buttons{flex-direction:column;align-items:stretch}
+    .hero-buttons .btn{justify-content:center}
+    .help-banner{flex-direction:column;text-align:center}
+    .booking-ctas{flex-direction:column;align-items:stretch}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo"><i class="fa-solid fa-leaf"></i> VILLA PIAGNE</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Accueil</a></li>
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#rooms">Logements</a></li>
+      <li><a href="#restaurant">Restaurant & Bar</a></li>
+      <li><a href="#events">Événements</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#booking" class="nav-cta">Réserver maintenant</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="hero-content">
+    <h1>Votre refuge secret au <span>cœur de Yaoundé</span></h1>
+    <p class="sub">Chambres, restaurant afro-métissé et événements privés à Bastos</p>
+    <div class="hero-buttons">
+      <a href="#rooms" class="btn btn-gold-outline"><i class="fa-solid fa-bed"></i> Découvrir nos chambres</a>
+      <a href="#restaurant" class="btn btn-terracotta"><i class="fa-solid fa-utensils"></i> Réserver une table</a>
+    </div>
+    <div class="trust-row">
+      <span>⭐ 100% Propre</span>
+      <span>🕐 Ouvert 24h/7</span>
+      <span>📍 Bastos, Yaoundé</span>
+      <span>🔒 Discret & Confidentiel</span>
+    </div>
+  </div>
+  <a href="#about" class="scroll-down" aria-label="Défiler"><i class="fa-solid fa-chevron-down"></i></a>
+</header>
+
+<main>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image reveal"></div>
+      <div class="about-text reveal">
+        <h2>Bienvenue à la Villa Piagne</h2>
+        <p>Nichée dans le quartier Bastos à Yaoundé, la Villa Piagne est un havre de paix alliant style, modernisme et exotisme. Dès que vous y pénétrez, vous êtes absorbés par une atmosphère qui dialogue entre confort et sérénité.</p>
+        <p>Un lieu cosy, discret, suffisamment confidentiel pour se sentir seul au monde, tout en restant proche du cœur de la ville.</p>
+        <div class="stats">
+          <div class="stat"><span class="stat-num" data-target="6">0</span><span class="stat-label">Logements</span></div>
+          <div class="stat"><span class="stat-num" data-target="100" data-suffix="%">0</span><span class="stat-label">Propre</span></div>
+          <div class="stat"><span class="stat-num" data-target="24" data-suffix="h">0</span><span class="stat-label">Ouvert</span></div>
+          <div class="stat"><span class="stat-num" data-target="5" data-prefix="★ ">0</span><span class="stat-label">Étoiles</span></div>
+        </div>
+        <div class="floating-quote">PIAGNE — la paix, la quiétude.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROOMS -->
+<section id="rooms">
+  <div class="container">
+    <h2 class="section-title reveal">Chambres, Suites & Studio</h2>
+    <p class="section-sub reveal">Chaque espace est une invitation à la détente</p>
+    <div class="rooms-grid">
+
+      <article class="room-card reveal">
+        <div class="room-image"><span class="badge gold">⭐ Premium</span><i class="fa-solid fa-bed bg-icon"></i></div>
+        <div class="room-body">
+          <h3>Confort 1</h3>
+          <p>Spacieuse et authentique, cette chambre offre le meilleur du confort avec une atmosphère zen et chaleureuse.</p>
+          <div class="amenities">
+            <span>🚿 Douche italienne</span><span>❄️ Clim</span><span>📺 TV</span><span>📶 Wi-Fi</span><span>🪞 Dressing</span><span>🖥️ Bureau</span>
+          </div>
+          <a href="#booking" class="btn btn-green">Voir la chambre</a>
+        </div>
+      </article>
+
+      <article class="room-card reveal">
+        <div class="room-image" style="background:linear-gradient(135deg,#2d5a3d,#c9a84c,#c4622d)"><span class="badge">🛁 Avec Baignoire</span><i class="fa-solid fa-bath bg-icon"></i></div>
+        <div class="room-body">
+          <h3>Confort 2</h3>
+          <p>Havre de paix avec décoration épurée et élégance indéniable. Dispose d'une baignoire ET d'une douche italienne séparée.</p>
+          <div class="amenities">
+            <span>🛁 Baignoire</span><span>🚿 Douche</span><span>❄️ Clim</span><span>📺 TV</span><span>📶 Wi-Fi</span><span>🪞 Dressing</span>
+          </div>
+          <a href="#booking" class="btn btn-green">Voir la chambre</a>
+        </div>
+      </article>
+
+      <article class="room-card reveal">
+        <div class="room-image" style="background:linear-gradient(135deg,#1a3c2e,#3a6b4f)"><i class="fa-solid fa-couch bg-icon"></i></div>
+        <div class="room-body">
+          <h3>Classique 1</h3>
+          <p>Chambre spacieuse avec télévision Smart, toilette interne et climatisation. Confort essentiel dans un cadre soigné.</p>
+          <div class="amenities">
+            <span>📺 Smart TV</span><span>❄️ Clim</span><span>🚿 Toilette</span><span>📶 Wi-Fi</span>
+          </div>
+          <a href="#booking" class="btn btn-green">Voir la chambre</a>
+        </div>
+      </article>
+
+      <article class="room-card reveal">
+        <div class="room-image" style="background:linear-gradient(135deg,#0f2a1f,#c9a84c)"><i class="fa-solid fa-door-closed bg-icon"></i></div>
+        <div class="room-body">
+          <h3>Classique 2</h3>
+          <p>Chambre confortable et lumineuse, équipée pour vos séjours business ou loisir, dans un cadre paisible.</p>
+          <div class="amenities">
+            <span>📺 Smart TV</span><span>❄️ Clim</span><span>🚿 Toilette</span><span>📶 Wi-Fi</span>
+          </div>
+          <a href="#booking" class="btn btn-green">Voir la chambre</a>
+        </div>
+      </article>
+
+      <article class="room-card reveal">
+        <div class="room-image" style="background:linear-gradient(135deg,#c9a84c,#1a3c2e)"><span class="badge">🏠 Idéal long séjour</span><i class="fa-solid fa-house-chimney bg-icon"></i></div>
+        <div class="room-body">
+          <h3>Studio</h3>
+          <p>Studio entièrement équipé, parfait pour un séjour prolongé en toute autonomie.</p>
+          <div class="amenities">
+            <span>🍳 Cuisine</span><span>❄️ Clim</span><span>📺 TV</span><span>📶 Wi-Fi</span><span>🚿 Salle de bain</span>
+          </div>
+          <a href="#booking" class="btn btn-green">Voir le studio</a>
+        </div>
+      </article>
+
+      <article class="room-card reveal">
+        <div class="room-image" style="background:linear-gradient(135deg,#c4622d,#1a3c2e,#c9a84c)"><span class="badge">🎉 Espace privatisable</span><i class="fa-solid fa-champagne-glasses bg-icon"></i></div>
+        <div class="room-body">
+          <h3>Terrasse Événements</h3>
+          <p>Espace ouvert pour anniversaires, mariages, cocktails, réunions d'amis et de famille. Chaque dimanche : Dimanche Taro !</p>
+          <div class="amenities">
+            <span>🎵 Sonorisation</span><span>🍽️ Service</span><span>🌿 Plein air</span><span>👥 Jusqu'à 80 pax</span>
+          </div>
+          <a href="#events" class="btn btn-green">Privatiser la terrasse</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="help-banner reveal">
+      <div>
+        <h3>Besoin d'aide pour choisir ?</h3>
+        <p>Places limitées — notre équipe vous répond directement, 24h/7.</p>
+      </div>
+      <a href="https://wa.me/237692204245" target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Contactez-nous sur WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- RESTAURANT -->
+<section id="restaurant">
+  <div class="container">
+    <h2 class="section-title reveal">Restaurant, Bar & Petit Déjeuner</h2>
+    <p class="section-sub reveal">Une expérience gourmande dans un cadre confidentiel</p>
+
+    <div class="tabs reveal">
+      <button class="tab-btn active" data-tab="resto">🍽️ Restaurant</button>
+      <button class="tab-btn" data-tab="bar">🍹 Bar</button>
+      <button class="tab-btn" data-tab="pdj">☕ Petit Déjeuner</button>
+    </div>
+
+    <div class="tab-panel active" id="resto">
+      <div class="tab-grid">
+        <div class="tab-image"><i class="fa-solid fa-utensils"></i></div>
+        <div>
+          <h3>Une cuisine afro-métissée dans un cadre zen</h3>
+          <p>Plats mijotés avec accompagnements variés, grillades, et notre spécialité : la côte de porc braisée. Déjeuner, dîner ou grignotage sur notre terrasse somptueuse.</p>
+          <div class="highlights">
+            <div class="highlight"><strong>🥩 Grillades</strong>Viandes & poissons</div>
+            <div class="highlight"><strong>🍲 Plats mijotés</strong>Recettes authentiques</div>
+            <div class="highlight"><strong>🥗 Accompagnements</strong>Variés & maison</div>
+            <div class="highlight"><strong>⭐ Spécialité</strong>Côte de porc braisée</div>
+          </div>
+          <a href="https://wa.me/237692204245" target="_blank" rel="noopener" class="btn btn-terracotta" style="margin-top:1.5rem"><i class="fa-brands fa-whatsapp"></i> Réserver une table</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="bar">
+      <div class="tab-grid">
+        <div class="tab-image" style="background:linear-gradient(135deg,#c4622d,#1a3c2e)"><i class="fa-solid fa-martini-glass-citrus"></i></div>
+        <div>
+          <h3>Le bar du salon VIP & de la terrasse</h3>
+          <p>Rafraîchissez-vous toute la journée sur notre terrasse ou dans le salon VIP.</p>
+          <div class="highlights">
+            <div class="highlight"><strong>🍹 Piagne Fresh</strong>Signature maison</div>
+            <div class="highlight"><strong>🌺 Bissap Maison</strong>Frais & parfumé</div>
+            <div class="highlight"><strong>🍷 Carte des vins</strong>Sélection soignée</div>
+            <div class="highlight"><strong>🍸 Cocktails</strong>Classiques & créations</div>
+          </div>
+          <div class="library-note">📚 Un bar entouré de livres — parce que le savoir aussi est désaltérant.</div>
+          <a href="tel:+237692204245" class="btn btn-terracotta" style="margin-top:1.2rem"><i class="fa-solid fa-phone"></i> Appeler le bar</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="pdj">
+      <div class="tab-grid">
+        <div class="tab-image" style="background:linear-gradient(135deg,#c9a84c,#faf8f2,#1a3c2e)"><i class="fa-solid fa-mug-hot"></i></div>
+        <div>
+          <h3>Petit déjeuner servi de 7h30 à 11h</h3>
+          <p>En intérieur ou en terrasse, un réveil tout en douceur pour bien commencer la journée.</p>
+          <div class="highlights">
+            <div class="highlight"><strong>🥐 Viennoiseries</strong>Pains & croissants</div>
+            <div class="highlight"><strong>🍯 Confitures</strong>Maison</div>
+            <div class="highlight"><strong>🍩 Beignets</strong>Locaux & croustillants</div>
+            <div class="highlight"><strong>🥘 Mets locaux</strong>Spécialités du jour</div>
+          </div>
+          <a href="mailto:villapiagne@gmail.com" class="btn btn-terracotta" style="margin-top:1.5rem"><i class="fa-solid fa-envelope"></i> Réserver votre table</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section id="events">
+  <div class="container">
+    <h2 class="section-title reveal">La Villa pour vos Événements</h2>
+    <p class="section-sub reveal">Créez des souvenirs inoubliables à la Villa Piagne — places limitées</p>
+
+    <div class="events-grid">
+      <div class="event-card reveal">
+        <div class="event-icon">🎂</div>
+        <h3>Anniversaires</h3>
+        <p>Une fête intime ou grandiose dans un cadre privilégié.</p>
+        <a href="https://wa.me/237692204245" target="_blank" rel="noopener" class="btn btn-terracotta">Demander un devis</a>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-icon">💍</div>
+        <h3>Mariages & Fiançailles</h3>
+        <p>Votre jour J dans un écrin de verdure et d'élégance.</p>
+        <a href="https://wa.me/237692204245" target="_blank" rel="noopener" class="btn btn-terracotta">Demander un devis</a>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-icon">🥂</div>
+        <h3>Cocktails & Soirées</h3>
+        <p>Ambiance feutrée, service impeccable, terrasse magique.</p>
+        <a href="https://wa.me/237692204245" target="_blank" rel="noopener" class="btn btn-terracotta">Demander un devis</a>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-icon">🏢</div>
+        <h3>Réunions & Team Building</h3>
+        <p>Un cadre inspirant pour vos rencontres professionnelles.</p>
+        <a href="https://wa.me/237692204245" target="_blank" rel="noopener" class="btn btn-terracotta">Demander un devis</a>
+      </div>
+    </div>
+
+    <div class="dimanche-box reveal">
+      <h3>📅 Dimanche Taro</h3>
+      <p>Chaque dimanche à la Villa — l'instant convivial qu'on attend toute la semaine.</p>
+      <a href="https://wa.me/237692204245" target="_blank" rel="noopener">En savoir plus →</a>
+    </div>
+
+    <div class="gallery reveal">
+      <div></div><div></div><div></div><div></div><div></div><div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <h2 class="section-title reveal">Ce que disent nos hôtes</h2>
+    <p class="section-sub reveal">Des expériences vécues, des émotions partagées</p>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Un endroit magique, discret et élégant. On se sent vraiment seul au monde. Je recommande vivement !"</p>
+        <div class="testi-author">— Aminata K., Douala</div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"La côte de porc braisée était incroyable. Et les chambres sont d'une propreté exemplaire."</p>
+        <div class="testi-author">— Jean-Paul M., Paris</div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Parfait pour notre anniversaire de mariage. L'équipe est aux petits soins. On reviendra !"</p>
+        <div class="testi-author">— Sophie & Eric T., Yaoundé</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+  <div class="container">
+    <h2 class="reveal">Prêt à vivre <span>l'expérience Villa Piagne</span> ?</h2>
+    <p class="sub reveal">Réservez votre chambre ou organisez votre événement — nous répondons 24h/7</p>
+    <div class="booking-ctas reveal">
+      <a href="tel:+237692204245" class="btn btn-gold-outline"><i class="fa-solid fa-phone"></i> Appeler maintenant</a>
+      <a href="https://wa.me/237692204245" target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+      <a href="mailto:villapiagne@gmail.com" class="btn btn-terracotta"><i class="fa-solid fa-envelope"></i> Envoyer un email</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title reveal">Contactez-nous</h2>
+    <p class="section-sub reveal">Un projet, une réservation, une question — nous sommes là</p>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>Coordonnées</h3>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i> Bastos, Yaoundé, Cameroun</li>
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:+237692204245">+237 692 20 42 45</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:villapiagne@gmail.com">villapiagne@gmail.com</a></li>
+          <li><i class="fa-solid fa-clock"></i> Ouvert 24h/7</li>
+        </ul>
+        <div class="social">
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://instagram.com/villapiagne" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/237692204245" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="name">Nom complet *</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="form-group">
+          <label for="phone">Téléphone</label>
+          <input type="tel" id="phone" name="phone" />
+        </div>
+        <div class="form-group">
+          <label for="type">Type de demande *</label>
+          <select id="type" name="type" required>
+            <option value="">— Choisir —</option>
+            <option>Réservation chambre</option>
+            <option>Réservation restaurant</option>
+            <option>Événement privé</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-terracotta"><i class="fa-solid fa-paper-plane"></i> Envoyer le message</button>
+      </form>
+    </div>
+
+    <div class="map reveal">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3980.601130226964!2d11.508883053630152!3d3.8953275856340013!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x108bcf0030a5e011%3A0x84ed4b0e37390ff1!2sVilla%20piagne%20Bastos!5e0!3m2!1sen!2scm!4v1769511964803!5m2!1sen!2scm" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Villa Piagne Bastos"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><i class="fa-solid fa-leaf"></i> VILLA PIAGNE</div>
+        <p>La paix. La quiétude. Le style.</p>
+        <div class="social" style="margin-top:1.2rem">
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://instagram.com/villapiagne" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/237692204245" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#rooms">Logements</a></li>
+          <li><a href="#events">Événements</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#rooms">Chambres & Studio</a></li>
+          <li><a href="#restaurant">Restaurant</a></li>
+          <li><a href="#restaurant">Bar & Lounge</a></li>
+          <li><a href="#events">Privatisation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>📍 Bastos, Yaoundé</li>
+          <li>📞 <a href="tel:+237692204245">+237 692 20 42 45</a></li>
+          <li>📧 <a href="mailto:villapiagne@gmail.com">villapiagne@gmail.com</a></li>
+          <li>🕐 24h/7</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2025 Villa Piagne Bastos. Tous droits réservés.</div>
+      <div>Développé avec <span style="color:#c4622d">❤</span> pour Villa Piagne</div>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING -->
+<a href="https://wa.me/237692204245" target="_blank" rel="noopener" class="wa-float" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<button class="back-top" id="backTop" aria-label="Retour en haut"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script>
+  // Navbar scroll
+  const navbar=document.getElementById('navbar');
+  const backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',()=>{
+    if(window.scrollY>60)navbar.classList.add('scrolled');else navbar.classList.remove('scrolled');
+    if(window.scrollY>400)backTop.classList.add('visible');else backTop.classList.remove('visible');
+  });
+  backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+  // Hamburger
+  const hamburger=document.getElementById('hamburger');
+  const navLinks=document.getElementById('navLinks');
+  hamburger.addEventListener('click',()=>navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+
+  // Tabs
+  document.querySelectorAll('.tab-btn').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+      document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+    });
+  });
+
+  // Reveal on scroll
+  const io=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}});
+  },{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // Counter animation
+  const counterIO=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting)return;
+      const el=e.target;
+      const target=+el.dataset.target;
+      const suffix=el.dataset.suffix||'';
+      const prefix=el.dataset.prefix||'';
+      let cur=0;
+      const step=Math.max(1,target/40);
+      const tick=()=>{
+        cur+=step;
+        if(cur>=target){el.textContent=prefix+target+suffix;return;}
+        el.textContent=prefix+Math.floor(cur)+suffix;
+        requestAnimationFrame(tick);
+      };
+      tick();
+      counterIO.unobserve(el);
+    });
+  },{threshold:0.5});
+  document.querySelectorAll('.stat-num').forEach(el=>counterIO.observe(el));
+
+  // Form
+  function handleSubmit(e){
+    e.preventDefault();
+    const f=e.target;
+    const name=f.name.value.trim();
+    const type=f.type.value;
+    const msg=encodeURIComponent(`Bonjour, je suis ${name}.\nType: ${type}\n\n${f.message.value}`);
+    window.open(`https://wa.me/237692204245?text=${msg}`,'_blank');
+    alert('Merci ! Votre message va être transmis via WhatsApp.');
+    f.reset();
+  }
+</script>
+</body>
+</html>
